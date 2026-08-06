@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="200" viewBox="0 0 1100 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f161e"/>
+      <stop offset="1" stop-color="#131b24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1100" height="220" fill="url(#bg)" rx="16"/>
+
+  <!-- labels (title) -->
+  <text x="550" y="38" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="20" fill="#84CC16">THE MYTHRIX GROUNDING PIPELINE</text>
+
+  <!-- stages -->
+  <g font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600">
+    <rect x="40"  y="76"  width="150" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="115" y="107" text-anchor="middle" fill="#a0e645">retrieve</text>
+    <rect x="220" y="76"  width="150" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="295" y="107" text-anchor="middle" fill="#a0e645">decompose</text>
+    <rect x="400" y="76"  width="160" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="480" y="107" text-anchor="middle" fill="#a0e645">evidence-map</text>
+    <rect x="590" y="76"  width="150" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="665" y="107" text-anchor="middle" fill="#a0e645">synthesize</text>
+    <rect x="770" y="76"  width="160" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="850" y="107" text-anchor="middle" fill="#a0e645">self-critique</text>
+    <rect x="960" y="76"  width="110" height="52" rx="26" fill="#84CC16" opacity="0.16" stroke="#84CC16" stroke-width="1.5"/>
+    <text x="1015" y="107" text-anchor="middle" fill="#a0e645">cite</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#84CC16" stroke-width="2.5" marker-end="url(#arr)" opacity="0.9">
+    <line x1="190" y1="102" x2="215" y2="102"/>
+    <line x1="370" y1="102" x2="395" y2="102"/>
+    <line x1="560" y1="102" x2="585" y2="102"/>
+    <line x1="740" y1="102" x2="765" y2="102"/>
+    <line x1="930" y1="102" x2="955" y2="102"/>
+  </g>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#84CC16"/>
+    </marker>
+  </defs>
+
+  <!-- subtitle -->
+  <text x="550" y="165" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="16" fill="#e8eaed">Every sub-claim must pass the evidence map or it is withheld — grounding is the contract, not a feature.</text>
+
+  <!-- footer chip -->
+  <text x="550" y="196" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#84CC16" opacity="0.85">Mythrix · citation-grounded AI research workspace</text>
+</svg>
