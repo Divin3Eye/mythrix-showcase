@@ -32,6 +32,8 @@ retrieve → decompose → evidence-map → synthesize → self-critique → cit
 
 A minimal, dependency-free TypeScript implementation of the **evidence-map → synthesize → self-critique → cite** stages — the part that makes answers *grounded*. It works with any embedding source and any LLM that speaks OpenAI-style chat completions, so you can swap in your own keys.
 
+**How it was built:** as an **AI-native builder**, I directed AI agents to write and iterate on this code, then reviewed and verified the results myself (typecheck, tests, and the demo output shown below). This repo is a concept demo of Mythrix's core idea — a real pattern, shown honestly.
+
 ```ts
 import { EvidenceMap, Synthesize, SelfCritique } from "./src/grounding";
 
